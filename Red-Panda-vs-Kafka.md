@@ -9,9 +9,7 @@ Cando tratatamos con unha gran ocupación das colas de traballo, realmente a lat
   
 <div>
   Comparativa de rendemento de Kafka e Red Panda:
-<center>
-    <img src="https://github.com/catedra-corunet/tfg-bcibeira/blob/main/grafico.svg" alt="gráfica de rendemento" width="80%">
-</center>
+<center><img src="https://github.com/catedra-corunet/tfg-bcibeira/blob/main/grafico.svg" alt="gráfica de rendemento" width="80%"></center>
   
 Tras analizar un pouco a gráfica, podemos ver que o mencionado previamente era certo. Mentres que a latencia de Red Panda tende a ser baixa con calquera nivel de ocupación dos nodos, Kafka a partir de ter unha ocupación un pouco superior ao 50% comeza a elevar a latencia moi rapidamente.
 
