@@ -1,7 +1,5 @@
 Inclúense nesta sección aquelas definicións específicas de dominio necesarias para comprender o problema.
 
-***
-
 ## Mecánica de fluidos
 - **Fluido** (Fluid): Material que se deforma continuamente e adoita a forma dun recipiente contedor.
 - **Presión** (Pressure): Forza que se aplica sobre unha superficie.
@@ -27,7 +25,6 @@ Inclúense nesta sección aquelas definicións específicas de dominio necesaria
 - **Modelo de turbulencia** (Turbulence model): O modelo de turbulencia k-omega é un modelo de dúas ecuacións que se utiliza como aproximación para as ecuacións de Navier-Stokes promediadas por Reynolds.
 
 
-***
 ## Referencias
 [Wikipedia EN](en.wikipedia.org)  
 [Wikipedia ES](es.wikipedia.org)  
