@@ -1,4 +1,7 @@
-Tras ter unha charla con Diego Villodas, onde me explicou en que consiste a ferramenta de Red Panda e o motivo que o levou a investigar sobre o seu uso e vantaxes, cheguei á conclusión de que nos vai ser de gran utilidade para o noso novo proxecto. A continuación contarei un poco en que consiste Red Panda e porque usalo en vez de Kafka.  
+# Red Panda vs Kafka
+Nunha primeira fase de análise semellaba que necesitabamos un sistema de mensaxería para comunicar o o servicor cos clientes que usaran a aplicación. Esto fixo pensar que o mellor era o uso de un Kafka, pero o descubremento de Red Panda fixo plantexar o seu uso en vez de Kafka.  
+  
+Diego Villodas, compañeiro de traballo, fixera unha comparativa destas dúas ferramentas e foi quen me axudou a descubrir estas dúas ferramentas. Tras ter unha charla con Diego, onde me explicou en que consiste a ferramenta de Red Panda e o motivo que o levou a investigar sobre o seu uso e vantaxes, cheguei á conclusión de que nos podía ser de gran utilidade para o meu proxecto. A continuación contarei un poco en que consiste Red Panda e porque usalo en vez de Kafka.  
 
 ### Antes de nada, ¿Qué é Red Panda?
 
@@ -37,6 +40,9 @@ En Red Panda sen embargo, todos os nodos están comunicados entre si, asumindo u
   - Reparto automático de datos e carga de traballo.
   - Operacións sen Zookeper.
   - Compatibilidade ca API de Kafka e os seus conectores.
+
+# ¿Mensaxería ou uso de colas?  
+Tras unha primeira fase de análise emerxeu a posibilidade de usar colas en vez de mensaxería, polo que se plantexa o uso de colas con RabitMQ en vez de Red Panda. 
 
 ### Referencias
 [Kafka](https://apiumacademy.com/es/blog/casos-de-uso-y-beneficios-de-kafka/)  
