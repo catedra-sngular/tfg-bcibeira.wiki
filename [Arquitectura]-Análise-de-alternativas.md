@@ -41,8 +41,18 @@ En Red Panda sen embargo, todos os nodos están comunicados entre si, asumindo u
   - Operacións sen Zookeper.
   - Compatibilidade ca API de Kafka e os seus conectores.
 
-# ¿Mensaxería ou uso de colas?  
-Tras unha primeira fase de análise emerxeu a posibilidade de usar colas en vez de mensaxería, polo que se plantexa o uso de colas con RabitMQ en vez de Red Panda. 
+# ¿Publicador-suscritor ou colas de mensaxes?  
+Tras unha primeira fase de análise emerxeu a posibilidade de usar un patrón de mensaxería basado en colas de mensaxes en vez de un patrón publicador-suscritor, que é o patrón de mensaxería analizado na primeira fase de análise. Motivado por este cambio, analizarase nesta segunda fase o uso de RabitMQ en vez de Red Panda. 
+
+### ¿Por qué usar RabbitMQ?
+- Transmisión de mensaxes individual e directa: Pódense transmitir os mensaxes de forma directa a unha única cola, pertencente a un único consumidor. Esto é interesante xa que para a aplicación necesitamos que se comuniquen os clientes co servidor e os mensaxes non poderían ser vistos por outros clientes.
+- Garantir a receptión das mensaxes: Permite que o consumidor acepte a entrega da mensaxe confirmando que o procesou adecuadamente ou en caso contrario, volver a procesalo.
+- Gran rendemento: Aínda que non permite millóns de mensaxes como Red Panda, permites miles de mensaxes que é unha cantidade máis que suficiente para o uso que requerimos.
+- Incorpora autenticación e control de acceso para cada compoñente.
+
+
+### RabbitMQ 
+
 
 ### Referencias
 [Kafka](https://apiumacademy.com/es/blog/casos-de-uso-y-beneficios-de-kafka/)  
